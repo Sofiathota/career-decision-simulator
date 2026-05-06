@@ -1,4 +1,4 @@
 [build]
-  base = "career-simulator"
+  base = "career-decision-simulator-main/career-simulator"
   command = "npm run build"
-  publish = "career-simulator/build"
+  publish = "build"
